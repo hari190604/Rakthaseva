@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "562356293570",
+    "project_id": "rakthaseva-bf5da",
+    "storage_bucket": "rakthaseva-bf5da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562356293570:android:e74119d476ae30a0e8905b",
+        "android_client_info": {
+          "package_name": "com.example.rakthaseva"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEsJA8A0Su70XAqB57H-29KOmNd40l8hw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
